@@ -37,7 +37,7 @@ void SHA256_Core_Init(SHA256_State *s) {
 }
 
 void SHA256_Block(SHA256_State *s, uint32 *block) {
-    uint32 w[80];
+    uint32 w[64];
     uint32 a,b,c,d,e,f,g,h;
     static const int k[] = {
         0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5,
